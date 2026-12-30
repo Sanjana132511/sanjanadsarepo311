@@ -5,10 +5,10 @@
             "name": "Debug C/C++",
             "type": "cppdbg",
             "request": "launch",
-            "program": "c:\\Users\\acer\\OneDrive\\Documents\\GitHub\\sanjanapython311\\DSA\\Day015 Binary Search Advanced Problems\\PaintersProblem_debug.exe",
+            "program": "c:\\Users\\acer\\OneDrive\\Documents\\GitHub\\sanjanapython311\\DSA\\Day016 selectionsort\\Selectionsort_debug.exe",
             "args": [],
             "stopAtEntry": true,
-            "cwd": "c:\\Users\\acer\\OneDrive\\Documents\\GitHub\\sanjanapython311\\DSA\\Day015 Binary Search Advanced Problems",
+            "cwd": "c:\\Users\\acer\\OneDrive\\Documents\\GitHub\\sanjanapython311\\DSA\\Day016 selectionsort",
             "environment": [
                 {
                     "name": "PATH",
